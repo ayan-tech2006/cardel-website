@@ -1,0 +1,14 @@
+# Dependency directories
+node_modules/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Project-specific ignores
+.idea/
+.vscode/
+
+# Ignore XAMPP-specific temp files if any
+php/
+error_log
